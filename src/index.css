@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background: linear-gradient(145deg, #EEF9F0 0%, #F7FCEB 52%, #EDF8F2 100%);
+    background-attachment: fixed;
+    color: #112A1F;
+    font-family: var(--font-sans);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.eco-hero-gradient {
+  background: linear-gradient(135deg, #136B3A 0%, #0E8E4A 58%, #15A358 100%);
+}
+
+.eco-mission-gradient {
+  background: linear-gradient(135deg, #FFFDF2 0%, #FEF6D3 100%);
+}

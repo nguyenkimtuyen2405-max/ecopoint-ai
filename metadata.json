@@ -1,0 +1,6 @@
+{
+  "name": "EcoPoint Học Đường — Trường THCS và THPT Sư phạm",
+  "description": "Ứng dụng giúp học sinh Trường THCS và THPT Sư phạm luyện phân loại rác, tích điểm ECO và cùng lớp chăm cây xanh ảo.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
